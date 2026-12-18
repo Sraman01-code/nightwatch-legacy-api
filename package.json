@@ -1,0 +1,31 @@
+{
+  "name": "nightwatch-legacy-api",
+  "version": "1.0.0",
+  "description": "A small notes API, deliberately pinned to old packages. A demo target for reqflow-nightwatch.",
+  "private": true,
+  "license": "MIT",
+  "author": "Sraman Nandi",
+  "main": "src/app.js",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "start": "node src/server.js",
+    "test": "node --test \"test/*.test.js\""
+  },
+  "dependencies": {
+    "cors": "2.8.5",
+    "dayjs": "1.11.0",
+    "express": "4.17.1",
+    "helmet": "4.6.0",
+    "joi": "17.6.0",
+    "jsonwebtoken": "8.5.1",
+    "lodash": "4.17.20",
+    "lowdb": "1.0.0",
+    "morgan": "1.10.0",
+    "uuid": "8.3.2"
+  },
+  "devDependencies": {
+    "supertest": "6.3.4"
+  }
+}
